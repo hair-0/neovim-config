@@ -1,12 +1,12 @@
 # Neovim Config
 
-基于 [lazy.nvim](https://github.com/folke/lazy.nvim) 的个人 Neovim 配置,全部使用 Lua 编写。
+基于 [lazy.nvim](https://github.com/folke/lazy.nvim) 的个人 Neovim 配置,全部使用 Lua 编写,轻量易扩展。
 
 ## ✨ 特性
 
 - **lazy.nvim 插件管理**:按需懒加载、自动安装、内置插件管理 UI
-- **bufferline**:标签页式 buffer 栏,支持图标和文件类型着色
-- **nvim-tree**:文件树(悬浮/侧边),支持 git 状态图标
+- **bufferline**:标签页式 Buffer 栏,支持图标与文件类型着色
+- **nvim-tree**:文件树,支持 Git 状态图标
 - **nvim-gdb**:在 Neovim 内进行 GDB 图形化调试
 - **vim-glsl**:GLSL(顶点/片元着色器等)语法高亮
 - 相对行号、光标行高亮、80 列参考线、终端内 `Esc` 返回普通模式等基础优化
@@ -32,7 +32,7 @@
 
 | 依赖 | 版本要求 | 说明 |
 | --- | --- | --- |
-| Neovim | **>= 0.9.0**(推荐最新 stable) | bufferline 需 0.8+,nvim-tree 需 0.9+,请勿使用发行版自带的旧版(如 Debian 的 0.6.x) |
+| Neovim | **>= 0.9.0**(推荐最新稳定版) | bufferline 需 0.8+,nvim-tree 需 0.9+,请勿使用发行版自带旧版(如 Debian 的 0.6.x) |
 | Git | >= 2.19 | lazy.nvim 的 partial clone 需要 |
 | Nerd Font(可选) | - | 用于显示 bufferline / nvim-tree 的图标 |
 | gdb / lldb(可选) | - | 仅使用 nvim-gdb 调试时需要:`sudo apt install gdb` |
@@ -81,7 +81,7 @@ nvim
 | `<A-t>t` | Normal | 打开 / 关闭文件树(NvimTreeToggle) |
 | `<Esc>` | Terminal | 退出终端模式,回到普通模式 |
 
-> 注:`<A-*>` 键位在部分终端(WSL、Tmux、远程终端)下可能被拦截,需要先在终端中开启 "Meta/Alt 发送 ESC" 或做相应映射。
+> 注:`<A-*>` 键位在部分终端(WSL、Tmux、远程终端)下可能被拦截,需要在终端中开启 "Meta/Alt 发送 ESC" 或做相应映射。
 
 ### nvim-gdb 调试快捷键
 
