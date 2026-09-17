@@ -1,19 +1,12 @@
 return function()
   return {
-    'https://github.com/sakhnik/nvim-gdb',
-    cmd = { "Gdb", "GdbDebug", "GdbRun" }, 
-    opts = {
-      -- Your nvim-gdb specific configuration goes here
-      -- Example:
-        signs = {
-            breakpoint = "🔴",
-            current_line = "▶️",
-        },
-        commands = {
-            "set confirm off",
-            "set pagination off",
-            "set disassembly-flavor intel",
-        },
-    }
+    'sakhnik/nvim-gdb',
+    cmd = { 'GdbStart', 'GdbStartLLDB', 'GdbStartPDB', 'GdbStartBashDB' },
+    config = function()
+      vim.g.nvimgdb_config_override = {
+        sign_breakpoint = { '🔴' },
+        sign_current_line = '▶️',
+      }
+    end,
   }
 end

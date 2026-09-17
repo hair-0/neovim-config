@@ -1,6 +1,6 @@
 return function()
     return {
-    'kyazdani42/nvim-tree.lua',
+    'nvim-tree/nvim-tree.lua',
     dependencies = 'nvim-tree/nvim-web-devicons',
     cmd = { "NvimTreeToggle", "NvimTreeOpen", "NvimTreeFindFile", "NvimTreeClose" },
     opts = {
@@ -50,10 +50,6 @@ return function()
             enable = false,
             update_cwd = false,
             ignore_list = {},
-        },
-        system_open = {
-            cmd = nil,
-            args = {},
         },
         diagnostics = {
             enable = false,

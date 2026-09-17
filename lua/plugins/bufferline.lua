@@ -9,7 +9,7 @@ return function()
       -- Your bufferline specific configuration goes here
       options = {
         mode = "buffers",
-        separator_style = "nil",
+        separator_style = "slant",
         always_show_bufferline = false, 
         show_buffer_close_icons = true,
         show_close_icon = true,

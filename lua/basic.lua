@@ -1,5 +1,6 @@
 vim.g.encoding = "UTF-8"
 vim.o.fileencoding = "UTF-8"
+vim.opt.termguicolors = true
 
 -- line numbers
 vim.opt.number = true
@@ -14,8 +15,6 @@ vim.opt.shiftwidth = 0
 
 -- autoread if file modified
 vim.opt.autoread = true
-vim.o.tabstop = 4
-vim.bo.tabstop = 4
 
 -- windows
 vim.opt.splitbelow = true
